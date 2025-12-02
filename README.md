@@ -7,7 +7,7 @@
    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
 ```
 
-A simple to-do list application with both CLI and web interfaces.
+A simple to-do list application with both CLI and web interface via flask
 
 > **✨ Disclaimer: I was told by a principal Software engineer that you truly haven't made it as a SWE until you have made a to-do app and that every great SWE has made one to-do list in their career, it's a rite of passage to the next level, without one you are an imposter and I don't want to be an impostor so here's mine 🎮 ✨**
 
